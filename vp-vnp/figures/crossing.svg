@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 216" width="760" height="216">
+<rect width="760" height="216" fill="#FFFFFF"/>
+<text x="250.0" y="18.0" font-family="CMU Serif, Latin Modern Roman, Computer Modern, serif" font-size="12" font-weight="400" fill="#15171A" text-anchor="start">wires that cross the split</text>
+<text x="240.0" y="51.0" font-family="CMU Serif, Latin Modern Roman, Computer Modern, serif" font-size="12" font-weight="400" fill="#15171A" text-anchor="end">12 points, all wired: 6 | 6</text>
+<rect x="250" y="36" width="390.0" height="22" rx="3" fill="#B57600"/>
+<text x="648.0" y="51.0" font-family="CMU Serif, Latin Modern Roman, Computer Modern, serif" font-size="12" font-weight="700" fill="#B57600" text-anchor="start">36</text>
+<text x="240.0" y="85.0" font-family="CMU Serif, Latin Modern Roman, Computer Modern, serif" font-size="12" font-weight="400" fill="#15171A" text-anchor="end">12 points, all wired: fewest (4 | 8)</text>
+<rect x="250" y="70" width="346.7" height="22" rx="3" fill="#B57600"/>
+<text x="604.7" y="85.0" font-family="CMU Serif, Latin Modern Roman, Computer Modern, serif" font-size="12" font-weight="700" fill="#B57600" text-anchor="start">32</text>
+<text x="240.0" y="119.0" font-family="CMU Serif, Latin Modern Roman, Computer Modern, serif" font-size="12" font-weight="400" fill="#15171A" text-anchor="end">8 points, all wired: 4 | 4</text>
+<rect x="250" y="104" width="173.3" height="22" rx="3" fill="#7C3AED"/>
+<text x="431.3" y="119.0" font-family="CMU Serif, Latin Modern Roman, Computer Modern, serif" font-size="12" font-weight="700" fill="#7C3AED" text-anchor="start">16</text>
+<text x="240.0" y="153.0" font-family="CMU Serif, Latin Modern Roman, Computer Modern, serif" font-size="12" font-weight="400" fill="#15171A" text-anchor="end">8 points, all wired: fewest (3 | 5)</text>
+<rect x="250" y="138" width="162.5" height="22" rx="3" fill="#7C3AED"/>
+<text x="420.5" y="153.0" font-family="CMU Serif, Latin Modern Roman, Computer Modern, serif" font-size="12" font-weight="700" fill="#7C3AED" text-anchor="start">15</text>
+<text x="240.0" y="187.0" font-family="CMU Serif, Latin Modern Roman, Computer Modern, serif" font-size="12" font-weight="400" fill="#15171A" text-anchor="end">a path of 8 or 12 points: fewest</text>
+<rect x="250" y="172" width="10.8" height="22" rx="3" fill="#5C636E"/>
+<text x="268.8" y="187.0" font-family="CMU Serif, Latin Modern Roman, Computer Modern, serif" font-size="12" font-weight="700" fill="#5C636E" text-anchor="start">1</text>
+</svg>
